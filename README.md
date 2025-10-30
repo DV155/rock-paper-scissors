@@ -1,0 +1,1 @@
+This is a basic example of the game of rock-paper scissors played within the web console. In this project I will demonstrate fundamental knowledge of JavaScript, such as functions, variables, conditionals and others
